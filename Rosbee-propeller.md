@@ -1,6 +1,4 @@
-# rosbee_propeller
-
-This is the spin code for the Parallax Propeller board of the Rosbee.
+rosbee_propeller located in rosbee_embedded contains the spin code for the Parallax Propeller board of the Rosbee.
 
 ## Installation
 
