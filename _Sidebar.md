@@ -1,5 +1,5 @@
 **[Home](../wiki)**
 
-**[Setup](/Setup)**
+**[Setup](./Setup)**
 * [Propeller Setup](./Rosbee-Propeller-Setup)
-* [ROS Setup](/Rosbee-ROS-Setup)
+* [ROS Setup](./Rosbee-ROS-Setup)
