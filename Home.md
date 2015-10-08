@@ -1,5 +1,5 @@
 # rosbee
-This repository contains source code for the Rosbee mobile platform.
+This repository contains source code and configuration files for the Rosbee mobile platform.
 
 ## rosbee_embedded:
 - rosbee_propeller:
