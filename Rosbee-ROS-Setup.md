@@ -31,4 +31,23 @@ Document version 0.1
    #Install additional packages required by the Rosbee packages using rosdep:
    $ rosdep install --from-paths ./src/rosbee/rosbee_ros --ignore-src --rosdistro indigo -y
 ```
+4  Add your current user to the dialout group (needed for communication between rosbee_node and hardware over a serial connection):
+```console
+   $ sudo adduser {YOUR_USERNAME} dialout
+```
+## Optional settings
+If you are only using one ROS workspace it might be useful to add the 'source .../../setup.bash' to your ~/.bashrc file. This way you no longer have manually enter the command when opening a new terminal. This can be done in the following way (replace {YOUR_WORKSPACE_LOCATION} with a valid address eg ~/catkin_ws):
+```console
+   $ echo 'source {YOUR_WORKSPACE_LOCATION}/devel/setup.bash' >> ~/.bashrc
+```
+To revert this addition to your bashrc file:
 
+1  Open the file in a editor:
+```console
+   $ gedit ~/.bashrc
+```
+2  Comment the added line by adding a '#' to the start of the line eg:
+```console
+   # source {YOUR_WORKSPACE_LOCATION}/devel/setup.bash
+```
+3  Save the file.
