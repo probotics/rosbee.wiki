@@ -5,4 +5,4 @@
 * [ROS Setup](./Rosbee-ROS-Setup)
   * [Rosbee Packages](./Rosbee-Packages)
   * [Network Setup]
-  * Optional Settings
+  * [Optional Settings](./Optional-Settings)
