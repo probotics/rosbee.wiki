@@ -6,7 +6,7 @@ Document version 0.1
 * [Setup a ROS Workspace](http://wiki.ros.org/catkin/Tutorials/create_a_workspace)
 * Internet connection
 
-## Setup
+## Setup Rosbee Packages
 1  Install Git:
 ```console
    $ sudo apt-get install git
