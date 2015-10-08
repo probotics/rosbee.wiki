@@ -3,6 +3,6 @@
 **[Setup](./Setup)**
 * [Propeller Setup](./Rosbee-Propeller-Setup)
 * [ROS Setup](./Rosbee-ROS-Setup)
-  * [Rosbee Packages]
+  * [Rosbee Packages](./Rosbee-Packages)
   * [Network Setup]
   * Optional Settings
