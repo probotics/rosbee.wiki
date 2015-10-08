@@ -7,7 +7,7 @@ This repository contains source code and configuration files for the Rosbee mobi
 
 ## rosbee_ros
 - rosbee_bringup
-  - Contains launchfiles for starting rosbee in a minimal configuration, a configuration with kinect, and a launchfile for needed for joystick control.
+  - Contains launchfiles for starting rosbee in a minimal configuration, a configuration with kinect, and a launchfile needed for joystick control.
 - rosbee_description
   - Contains a URDF description of the rosbee robot.
 - rosbee_node
