@@ -1,0 +1,22 @@
+To run a launch file:
+```console
+   $ roslaunch {PACKAGE_NAME} {LAUNCHFILE_NAME}.launch
+   #Example:
+   $ roslaunch rosbee_bringup minimal.launch
+```
+## Multi Machine Setups
+In multi machine setups launch the files listed for Rosbee **first**.
+### Basic remote control
+| **Package name**    | **Rosbee**    | **Workstation** |
+|:-------------------:|:-------------:|:---------------:|
+| rosbee_bringup      | minimal       | joystick        |
+### Manual mapping using [gmapping](http://wiki.ros.org/gmapping)
+| **Package name**    | **Rosbee**         | **Workstation** |
+|:-------------------:|:------------------:|:---------------:|
+| rosbee_bringup      | rosbee_with_kinect | joystick        |
+| rosbee_navigation   | gmapping           |                 |
+### Autonomous Navigation using [gmapping](http://wiki.ros.org/gmapping) and [move_base](http://wiki.ros.org/move_base)
+| **Package name**    | **Rosbee**                     | **Workstation** |
+|:-------------------:|:------------------------------:|:---------------:|
+| rosbee_bringup      | rosbee_with_kinect             |                 |
+| rosbee_navigation   | move_base_gmapping_demo.launch |                 |
