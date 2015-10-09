@@ -3,9 +3,9 @@ If you are only using one ROS workspace it might be useful to add the 'source ..
 ```console
    $ echo 'source {YOUR_WORKSPACE_LOCATION}/devel/setup.bash' >> ~/.bashrc
 ```
-To revert this addition to your bashrc file:
+If needed this addition can be reverted:
 
-1  Open the file in a text editor:
+1  Open the bashrc file in a text editor:
 ```console
    $ gedit ~/.bashrc
 ```
