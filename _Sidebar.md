@@ -5,4 +5,5 @@
 * [ROS Setup](./Rosbee-ROS-Setup)
   * [Rosbee Packages](./Rosbee-Packages)
   * [Network Setup](./Network-Setup)
+  * [Kinect Setup](./Kinect-Setup)
   * [Optional Settings](./Optional-Settings)
