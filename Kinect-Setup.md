@@ -1,5 +1,5 @@
 ### Modifying the position of the Kinect Sensor
-Currently a Kinect is part of the Rosbee model described by the [URDF](http://wiki.ros.org/urdf) files found in [rosbee_description](../tree/master/rosbee_ros/rosbee_description). The position of the Kinect sensor is defined in the file [rosbee.urdf.xacro](../blob/master/rosbee_ros/rosbee_description/robots/rosbee.urdf.xacro) by the following code:
+Currently a Kinect is part of the Rosbee model described by the [URDF](http://wiki.ros.org/urdf) files found in [rosbee_description](../tree/master/rosbee_ros/rosbee_description). When mounting a Kinect sensor to Rosbee certain parameters **should** be changed to match the new position of the Kinect sensor. The position of the Kinect sensor is defined in the file [rosbee.urdf.xacro](../blob/master/rosbee_ros/rosbee_description/robots/rosbee.urdf.xacro) by the following code:
 ```xml
 <!--  kinect sensor -->
 <xacro:sensor_kinect parent="top_plate_link">
