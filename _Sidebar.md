@@ -7,3 +7,6 @@
   * [Network Setup](./Network-Setup)
   * [Kinect Setup](./Kinect-Setup)
   * [Optional Settings](./Optional-Settings)
+
+**Usage**
+* [ROS Launch Scenarios](./ROS-Launch-Scenarios)
