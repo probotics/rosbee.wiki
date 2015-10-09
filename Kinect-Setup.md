@@ -17,7 +17,7 @@ In this case `xyz="-0.100 0.0000 0.126"` describes the translation in X, Y and Z
 * -0.100 meter back of the center of the _top plate_
 * 0.000 meter to the left of the _top plate_
 * 0.126 above the center of the _top plate_
-* has no change in orientation meaning the Kinect filed of view is pointed forwards in relation to the robot
+* has no change in orientation meaning the Kinect field of view is pointed forwards in relation to the robot
 
 When mounting a Kinect sensor the parameters described above **should** be changed to match the new position of the Kinect sensor.
 
