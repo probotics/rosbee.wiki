@@ -6,7 +6,7 @@
    #Navigate to your workspace source folder and clone the Rosbee repository
    $ roscd
    $ cd ../src
-   $ git clone https://github.com/KrisPiters/rosbee.git
+   $ git clone https://github.com/probotics/rosbee.git
 ```
 2  Installing additional dependencies for the Rosbee packages:
 ```console
