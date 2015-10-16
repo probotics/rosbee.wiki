@@ -9,7 +9,7 @@ Requirements:
 
 ### Steps
 - Download a local copy of the Rosbee repository by either making a local clone or downloading it as [.zip file](../archive/master.zip)
-- Open ros_parallax_diff_drive V1.3.spin located in the rosbee_propeller folder with the Parallax Propeller Tool software
+- Open ros_parallax_diff_drive v1.3.spin located in the rosbee_propeller folder with the Parallax Propeller Tool software
 - Check if the Propeller Board can be identified (F7):
 ![Identify Propeller Hardware](./images/propelleridentify.png)
 - If found the Propeller Tool reports back with the COM port:
