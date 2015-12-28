@@ -14,9 +14,9 @@ In multi machine setups launch the files listed for Rosbee **first**.
 | **Package name**    | **Rosbee**         | **Workstation** |
 |:-------------------:|:------------------:|:---------------:|
 | rosbee_bringup      | rosbee_with_kinect | joystick        |
-| rosbee_navigation   | gmapping           |                 |
+| rosbee_navigation   | gmapping           | rviz_nav_desktop                |
 ### Autonomous Navigation using [gmapping](http://wiki.ros.org/gmapping) and [move_base](http://wiki.ros.org/move_base)
 | **Package name**    | **Rosbee**                     | **Workstation** |
 |:-------------------:|:------------------------------:|:---------------:|
 | rosbee_bringup      | rosbee_with_kinect             |                 |
-| rosbee_navigation   | move_base_gmapping_demo.launch |                 |
+| rosbee_navigation   | move_base_gmapping_demo        |rviz_nav_desktop |
