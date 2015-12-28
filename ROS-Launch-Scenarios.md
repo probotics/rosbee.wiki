@@ -16,7 +16,6 @@ In multi machine setups launch the files listed for Rosbee **first**.
 | rosbee_bringup      | rosbee_with_kinect | joystick        |
 | rosbee_navigation   | gmapping           | rviz_nav_desktop                |
 ### Autonomous Navigation using [gmapping](http://wiki.ros.org/gmapping) and [move_base](http://wiki.ros.org/move_base)
-Save map with: rosrun map_server map_saver -f /tmp/my_map
 | **Package name**    | **Rosbee**                     | **Workstation** |
 |:-------------------:|:------------------------------:|:---------------:|
 | rosbee_bringup      | rosbee_with_kinect             |                 |
