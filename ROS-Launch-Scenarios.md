@@ -1,4 +1,5 @@
 1 First prepare the network for Robot PC and control pc acoording: http://wiki.ros.org/turtlebot/Tutorials/indigo/Network%20Configuration
+
 2 Prepare the right export variables: http://wiki.ros.org/turtlebot/Tutorials/indigo/Create%20Base
 
 3 Rosbee can be used in three modes: joystick, joystick map building and auto navigating and map building
